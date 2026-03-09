@@ -1,0 +1,24 @@
+# Секретные ключи — НИКОГДА не пушить
+config.py
+
+# История чата (меняется в рантайме)
+history.json
+
+# Python кэш
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Логи
+*.log
+
+# Виртуальное окружение
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
